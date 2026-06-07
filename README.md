@@ -3,6 +3,14 @@
 ## Project Overview
 Scholar-Mate is an AI-assisted scholarship eligibility checking platform for Indian students. The platform collects student information through a multi-step form, evaluates eligibility against scholarship criteria, and displays matching scholarships accurately and securely.
 
+## Project Status
+
+* Status: MVP Phase Completed
+* Database: Supabase Integrated
+* Deployment Target: Vercel
+* Repository Visibility: Private
+* Current Stage: Production Deployment Preparation
+
 ## Features
 - **Multi-step Eligibility Form:** Streamlined data collection process for student profiles.
 - **Scholarship Matching Engine:** Robust rule-based deterministic matching engine.
@@ -89,27 +97,13 @@ This project is fully ready to be deployed to **Vercel** with a **Supabase** bac
 - Email notifications
 
 ## License
-MIT License
 
-Copyright (c) 2026 Nitish
+All Rights Reserved © 2026 team Scholar-Mate (tejavya)
+This project and its source code are proprietary and confidential.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Unauthorized copying, modification, redistribution, reverse engineering, commercial usage, or reproduction of any part of this project without explicit written permission from the project owners is prohibited.
 
 ## Contributors
-- **Owner:** Nitish
+
+* Nitish, Anjali Maurya  
+* Tejvya — Team Member & Contributors
